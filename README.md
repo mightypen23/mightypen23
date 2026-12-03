@@ -23,5 +23,5 @@
 ## Languages and tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,dart,express,figma,firebase,flutter,git,js,linux,nodejs,postgres,postman,react,tailwind,ts" alt="C++, Dart, Express, Figma, Firebase, Flutter, Git, JavaScript, Linux, Node.js, PostgreSQL, Postman, React, Tailwind CSS, and TypeScript" />
+  <img src="https://skillicons.dev/icons?i=cpp,dart,express,figma,flutter,git,js,linux,nodejs,postgres,postman,react,tailwind,ts" alt="C++, Dart, Express, Figma, Firebase, Flutter, Git, JavaScript, Linux, Node.js, PostgreSQL, Postman, React, Tailwind CSS, and TypeScript" />
 </p>
