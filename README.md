@@ -1,24 +1,27 @@
-# Hi 👋, I'm Yitayal Yalelet
+<p align="center">
+  <img src="https://i.pinimg.com/1200x/da/f3/a1/daf3a10fc2a9a99cc3cc6dc2d2f08c6b.jpg" alt="Yitayal Yalelet profile banner" width="100%" height="40%" />
+</p>
+<h1 align="center">Hi, I'm Yitayal Yalelet 👋</h1>
 
-### A software developer
-
-- 🔭 I'm currently working on **pinecone**
-
-- 🌱 I'm currently learning **Golang**
-
-- 👯 I'm looking to collaborate on **Real world problem solving projects **
-
-- 💬 Ask me about **Web development specially Frontend development**
-
-- 📫 How to reach me **yitayalyalelet@gmail.com**
-
-- 👨‍💻 All of my projects are available at **[https://yitayalyalelet.vercel.app](https://yitayalyalelet.vercel.app)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/mightypen23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mightypen23" height="30" width="40" /></a>
+<p align="center">
+  Software developer focused on building useful, user-friendly web experiences.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dart" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dart" alt="dart" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+<p align="center">
+  <a href="https://yitayalyalelet.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-5B6CFF?style=for-the-badge" alt="Visit my portfolio"></a>
+  <a href="mailto:yitayalyalelet@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+  <a href="https://github.com/mightypen23"><img src="https://img.shields.io/badge/GitHub-mightypen23-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+</p>
 
+## About me
+
+- 🔭 Currently working on **Pinecone**
+- 🌱 Learning **Go**
+- 💬 Ask me about **web development, especially frontend development**
+- 🤝 Interested in collaborating on **real-world problem-solving projects**
+
+## Languages and tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,dart,express,figma,firebase,flutter,git,js,linux,nodejs,postgres,postman,react,tailwind,ts" alt="C++, Dart, Express, Figma, Firebase, Flutter, Git, JavaScript, Linux, Node.js, PostgreSQL, Postman, React, Tailwind CSS, and TypeScript" />
+</p>
