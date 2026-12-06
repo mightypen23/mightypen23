@@ -22,6 +22,22 @@
 
 ## Languages and tools
 
+### Programming languages
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,dart,express,figma,flutter,git,js,linux,nodejs,postgres,postman,react,tailwind,ts" alt="C++, Dart, Express, Figma, Firebase, Flutter, Git, JavaScript, Linux, Node.js, PostgreSQL, Postman, React, Tailwind CSS, and TypeScript" />
+  <img src="https://skillicons.dev/icons?i=cpp,dart,js,ts" alt="C++, Dart, JavaScript, and TypeScript" />
+</p>
+
+### Frameworks and libraries
+<p>
+  <img src="https://skillicons.dev/icons?i=express,flutter,react,tailwind" alt="Express, Flutter, React, and Tailwind CSS" />
+</p>
+
+### Backend and data
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,nodejs,postgres" alt="Firebase, Node.js, and PostgreSQL" />
+</p>
+
+### Developer tools and platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,git,linux,postman" alt="Figma, Git, Linux, and Postman" />
 </p>
