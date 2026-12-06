@@ -15,10 +15,28 @@
 
 ## About me
 
-- 🔭 Currently working on **Pinecone**
-- 🌱 Learning **Go**
-- 💬 Ask me about **web development, especially frontend development**
-- 🤝 Interested in collaborating on **real-world problem-solving projects**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Currently building</strong><br>
+      Pinecone
+    </td>
+    <td width="50%" valign="top">
+      <strong>Currently learning</strong><br>
+      Go
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Areas of focus</strong><br>
+      Web development, especially frontend development
+    </td>
+    <td width="50%" valign="top">
+      <strong>Open to</strong><br>
+      Collaborating on real-world problem-solving projects
+    </td>
+  </tr>
+</table>
 
 ## Languages and tools
 
